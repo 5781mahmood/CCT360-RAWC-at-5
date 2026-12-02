@@ -1,0 +1,11 @@
+{
+  "room": "RAWC weight room",
+  "stations": [
+    { "name": "Bench", "taken": true },
+    { "name": "Squat rack", "taken": true },
+    { "name": "Dumbbells", "taken": false },
+    { "name": "Cable", "taken": false },
+    { "name": "Treadmill", "taken": false },
+    { "name": "Mats", "taken": false }
+  ]
+}
